@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Armen 👋
 
-<!--
-**ArmenKhurshudov/ArmenKhurshudov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Java Backend Developer building robust and scalable backend services with Java and Spring Boot.
 
-Here are some ideas to get you started:
+## 🚀 Expertise & Focus
+- Java 17+
+- Spring Boot & REST APIs
+- SQL (MySQL, PostgreSQL)
+- Git & GitHub
+- Object-Oriented Programming & Collections
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Projects & Contributions
+- Backend microservices and RESTful APIs
+- Active contributions to personal and open-source projects
+
+## 📫 Connect with me
+- GitHub: [github.com/ArmenKhurshudov](https://github.com/ArmenKhurshudov)
